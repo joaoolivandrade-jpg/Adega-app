@@ -2,24 +2,34 @@
 
 Jogos de Windows no Mac, sem complicação. Instale a Steam com um clique, baixe seus jogos e jogue.
 
-**[Baixar o Adega](https://github.com/joaoolivandrade-jpg/Adega-app/releases/latest/download/Adega.zip)**
+## [⬇️ Baixar o Adega](https://github.com/joaoolivandrade-jpg/Adega-app/releases/latest/download/Adega.dmg)
 
-> Versão de teste. Vai ter falhas: conte o que aconteceu em [Issues](https://github.com/joaoolivandrade-jpg/Adega-app/issues).
+Precisa de um Mac com chip da Apple (M1 ou mais novo), macOS 15 ou mais novo e uns 5 GB livres, mais o espaço dos jogos.
 
-## O que precisa
-
-- Mac com chip da Apple (M1 ou mais novo) e macOS 15 ou mais novo
-- Uns 3 GB livres, mais o espaço dos jogos
-- Rosetta, um componente gratuito da Apple. Se faltar, o Adega mostra como instalar
+> Versão de teste. Vai ter falhas: conte o que aconteceu em [Issues](https://github.com/joaoolivandrade-jpg/Adega-app/issues). No Adega, **Ajuda → Relatar problema** monta o texto para você.
 
 ## Como instalar
 
-1. Baixe, abra o zip e arraste o **Adega** para a pasta **Aplicativos**.
-2. Abra o Adega. O Mac vai avisar que não conseguiu verificar o app, porque ele ainda não tem o selo da Apple. Feche o aviso.
-3. Vá em **Ajustes do Sistema → Privacidade e Segurança**, desça até o aviso sobre o Adega e clique em **Abrir Mesmo Assim**. Só faça isso se confiar em quem te mandou este link.
-4. Clique em **Preparar o Adega** (baixa uns 514 MB, uma vez só) e depois em **Instalar a Steam**.
+Abra o arquivo que baixou e siga os passos. A mesma imagem vem junto, dentro dele.
 
-Na primeira vez, a Steam leva uns 3 minutos se atualizando antes de abrir.
+![Passo a passo: arraste o Adega para Aplicativos; abra e feche o aviso; vá em Ajustes do Sistema, Privacidade e Segurança; clique em Abrir Mesmo Assim](como-instalar.png)
+
+Só libere se você confia em quem te mandou este link.
+
+Depois de abrir, clique em **Preparar o Adega** (baixa uns 514 MB, uma vez só) e em **Instalar a Steam**. Na primeira vez, a Steam leva uns 3 minutos se atualizando antes de abrir.
+
+<details>
+<summary><b>Não consegui instalar</b></summary>
+
+| O que aparece | O que fazer |
+|---|---|
+| O botão "Abrir Mesmo Assim" não está lá | Tente abrir o Adega de novo e volte aos Ajustes. Ele some depois de um tempo. |
+| "Não é compatível com este Mac" | O Mac tem chip Intel ou macOS anterior ao 15. O Adega não roda nele. |
+| "Está danificado" | O download veio com defeito. Baixe de novo. |
+| O Adega pede o Rosetta | É um componente gratuito da Apple. Siga o que ele mostra na tela. |
+| O Mac pede uma senha de administrador que você não tem | Peça a quem cuida do Mac. |
+
+</details>
 
 ## O que saber antes
 
